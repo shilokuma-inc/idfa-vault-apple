@@ -57,6 +57,7 @@ final class IDFAVaultUITests: XCTestCase {
         app.buttons["settings"].tap()
         XCTAssertTrue(app.switches["hidesWhileCapturing"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.buttons["autoLock"].exists)
+        XCTAssertEqual(app.staticTexts["settings_copyright"].label, "© 2026 Takumi Muraishi. All rights reserved.")
 
         app.buttons["Back"].tap()
         XCTAssertTrue(app.staticTexts["ownIdentifier"].waitForExistence(timeout: 5))
