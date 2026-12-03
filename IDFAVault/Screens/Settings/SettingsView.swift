@@ -3,6 +3,7 @@
 //  IDFAVault
 //
 //  設定（デザインの Settings）。SECURITY / DISPLAY / ICLOUD の 3 グループ（仕様書 3.5）。DISPLAY にはコピーの形式も置く。
+//  いちばん下に、このアプリの著作権表示を出す。
 //
 
 import SwiftUI
@@ -135,6 +136,8 @@ struct SettingsForm: View {
                 .lineSpacing(3)
                 .fixedSize(horizontal: false, vertical: true)
                 .padding(.horizontal, 4)
+
+            copyrightFooter
         }
         .alert(Text("Delete All iCloud Sync Data?"), isPresented: $confirmsDeletion) {
             Button(role: .destructive) {
@@ -156,6 +159,25 @@ struct SettingsForm: View {
         } message: {
             Text("Check your connection and iCloud settings, and try again.")
         }
+    }
+
+    /// このアプリの著作権表示。iPhone・iPad・Mac・visionOS のどの設定でも、いちばん下に出す
+    private var copyrightFooter: some View {
+        VStack(alignment: .leading, spacing: 3) {
+            Text(verbatim: AppCopyright.allRightsReserved)
+                .font(.caption.weight(.semibold))
+                .foregroundStyle(HeatTint.secondaryText)
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityIdentifier("settings_copyright")
+            Text("The contents of this app may not be copied or redistributed without permission.")
+                .font(.caption)
+                .foregroundStyle(HeatTint.tertiaryText)
+                .lineSpacing(3)
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityIdentifier("settings_copyright_notice")
+        }
+        .padding(.horizontal, 4)
+        .padding(.top, 8)
     }
 
     /// オフにしたら iCloud のこの端末のレコードを消すので、設定の値を直接は書き換えない
