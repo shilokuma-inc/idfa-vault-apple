@@ -10,7 +10,7 @@
   ],
   "name": "IDFA Vault",
   "subtitle": "広告IDを生体認証で安全に確認",
-  "promotionalText": "広告識別子（IDFA）を、Face ID・Touch ID・Optic IDのロックの奥で確認して、すぐにコピー。同期するのは自分のiCloudだけです。",
+  "promotionalText": "広告識別子（IDFA）をFace ID・Touch ID・Optic IDのロックの奥で確認してすぐにコピー\n同期するのは自分のiCloudだけ",
   "whatsNew": {
     "version": "1.1.1",
     "text": "• 設定の画面に、著作権の表示を足しました。使い方は変わりません。"
