@@ -1,8 +1,8 @@
 IDFA Vault for Mac - Notes for App Review
 
-1. SCREEN RECORDING
-A screen recording from a physical Mac running the latest macOS is attached. It starts by launching the app and shows unlocking with Touch ID, the explanation that macOS doesn't provide the IDFA to Mac apps, the IDFAs of the user's iPhone and iPad synced through iCloud in the sidebar, copying one and showing it as a QR code, settings, the menu bar item, and locking the app again. No permission prompts appear except Touch ID.
-Screen recording protection: to protect the IDFA, the app excludes its windows from screen recording and screen sharing ("Hide During Screen Recording or Mirroring", on by default). For this video it was turned off in the app's Settings (the sliders button at the top right, or IDFA Vault > Settings). If you record the screen while testing, turn it off first.
+1. USER FLOW
+The typical flow is: launching the app, unlocking with Touch ID, the explanation that macOS doesn't provide the IDFA to Mac apps, the IDFAs of the user's iPhone and iPad synced through iCloud in the sidebar, copying one and showing it as a QR code, settings, the menu bar item, and locking the app again. No permission prompts appear except Touch ID. No screen recording is attached; one captured on a physical Mac can be provided through our App Review reply when requested.
+Screen recording protection: to protect the IDFA, the app excludes its windows from screen recording and screen sharing ("Hide During Screen Recording or Mirroring", on by default). It can be turned off in the app's Settings (the sliders button at the top right, or IDFA Vault > Settings). If you record the screen while testing, turn it off first.
 The app has no account registration, login, user-generated content, paid content, or In-App Purchases.
 
 2. APP TRACKING TRANSPARENCY
