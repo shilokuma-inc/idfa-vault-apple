@@ -260,6 +260,7 @@ App Store のプロダクトページに載せるものは、`AppStore/` の JSO
 - 2〜6 は [AppStore/review_notes.txt](AppStore/review_notes.txt) の雛形の `TODO:` を英語で書き換え、`Metadata/App Store` でメモに反映します。UI が英語でなければ、ボタンの文言を原文のまま引用し、角括弧で英訳を添えると、審査の担当者が画面と突き合わせられます
 - 1 の画面収録は API で反映しないので、App Store Connect の「App Review に関する情報」の添付ファイルに付けます。撮る前に、審査に出すビルドを TestFlight で実機に入れ、一度削除してから入れ直して初回起動の状態にします。集中モードで通知を止め、ホーム画面からアプリを起動するところから撮ります
 - 画面収録は**プラットフォームの版ごと**に、その OS の実機で撮って添付します。visionOS の版は、iPhone の動画だけを添付していたので、Vision Pro の実機の動画を求められて戻ってきました（2026-11-11）。macOS・visionOS の版のメモは [AppStore/review_notes_macos.txt](AppStore/review_notes_macos.txt)・[AppStore/review_notes_visionos.txt](AppStore/review_notes_visionos.txt) に分けています（`app_info.json` の `review.platformNotesFiles`）。画面の説明や手順を変えたら、3 つのメモをそろえて直します
+- **アップデートの版では、画面収録を添付しません**（2026-12 に決めました）。3 つのメモの項目 1 も「添付している」とは書かず、典型的な流れと「求められたら返信で渡す」ことだけを書きます。添付の欄は新しい版に引き継がれないので、メモに「添付している」と書いたままだと、メモと実際が食い違います（1.1.1 の提出の前に気づきました）。最初の審査と、審査から求められたときだけ、上の手順で撮ります
 - このアプリは画面収録中に IDFA を隠すので（「Hide During Screen Recording or Mirroring」、既定はオン）、撮る前にアプリの設定でオフにします。動画には本物の IDFA が写るので、URL で公開せず、添付ファイルで渡します
 - アプリ名や説明文に他社の商標（番組名・ゲーム名など）を入れるなら、6 で聞かれます。許諾が無ければ Guideline 5.2.1（知的財産）で名前を変えるよう求められることがあるので、名前を決める段階で判断します
 
@@ -278,7 +279,7 @@ API が無い・アカウントで一度だけ行うなど、ワークフロー�
 | 項目 | 理由・手順 |
 |---|---|
 | アプリの作成（名前・プライマリ言語・バンドル ID・SKU） | API で作れません。「5. App Store Connect にアプリを作成する」の手順で、Upload の Job Summary に出る値で作ります |
-| App Review に関する情報の添付ファイル（実機の画面収録） | API で反映していません。最初の審査では求められることが多いので、上の「審査メモと画面収録」の手順で撮って添付します |
+| App Review に関する情報の添付ファイル（実機の画面収録） | API で反映していません。最初の審査では求められることが多いので、上の「審査メモと画面収録」の手順で撮って添付します。アップデートの版では付けません |
 | App のプライバシー（収集するデータの申告） | API がありません。[IDFAVault/PrivacyInfo.xcprivacy](IDFAVault/PrivacyInfo.xcprivacy) とプライバシーポリシーに合わせて「App のプライバシー」で答え、公開します |
 | 2 つ目以降のバージョンの作成 | 今は App Store Connect の画面で作る運用にしています（「iOS アプリ」の＋）。作らずに `Metadata/App Store` を流すと「編集できる状態のバージョンがありません」で止まります（dry-run は配信中の値と比べます） |
 | ビルドの選択と審査への提出 | リリースの判断なので人が行います。輸出コンプライアンスは [IDFAVault/Info.plist](IDFAVault/Info.plist)（iOS は [IDFAVault/Info-iOS.plist](IDFAVault/Info-iOS.plist)）の `ITSAppUsesNonExemptEncryption`（`false`）で申告済みなので、聞かれません |

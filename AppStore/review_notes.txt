@@ -1,9 +1,9 @@
 IDFA Vault - Notes for App Review
 
-1. SCREEN RECORDING
-A screen recording from a physical iPhone running the latest iOS is attached. It starts by launching the app from the Home Screen and shows unlocking with Face ID, this device's IDFA, copying and sharing it, the user's other devices synced through iCloud, settings, and locking the app again.
-Screen recording protection: to protect the IDFA, the app covers its screen while the screen is recorded or mirrored ("Hide During Screen Recording or Mirroring", on by default). For this video it was turned off in the app's Settings (the sliders button at the top right). If you record the screen while testing, turn it off before you start recording (while recording, the cover also hides Settings).
-On iPhone and iPad, the App Tracking Transparency prompt appears after unlocking while the permission is not yet determined. It is not in the video because tracking was already allowed on this device.
+1. USER FLOW
+The typical flow is: launching the app from the Home Screen, unlocking with Face ID, this device's IDFA, copying and sharing it, the user's other devices synced through iCloud, settings, and locking the app again. No screen recording is attached; one captured on a physical iPhone can be provided through our App Review reply when requested.
+Screen recording protection: to protect the IDFA, the app covers its screen while the screen is recorded or mirrored ("Hide During Screen Recording or Mirroring", on by default). It can be turned off in the app's Settings (the sliders button at the top right). If you record the screen while testing, turn it off before you start recording (while recording, the cover also hides Settings).
+On iPhone and iPad, the App Tracking Transparency prompt appears after unlocking while the permission is not yet determined.
 The app has no account registration, login, user-generated content, paid content, or In-App Purchases.
 
 2. PURPOSE AND TARGET AUDIENCE
